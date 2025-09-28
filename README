@@ -1,0 +1,51 @@
+Pirate’s Revenge
+================
+
+A Node.js multiplayer pirate game prototype designed to demonstrate client vs. server architecture, multiplayer networking, and a combat system with physics — all built without the use of a traditional game engine.
+
+------------------------------------------------------------
+STORY
+------------------------------------------------------------
+Long ago, the notorious pirate Captain Scurvy ruled the seas with a chest full of treasure. But his riches were stolen by vicious, bone-rattling skeleton mobs that now haunt the land.
+
+It’s up to you (and your fellow players) to fight through the skeleton hordes, retrieve Captain Scurvy’s treasure, and restore his honor. Will you claim victory, or will the skeletons claim your bones?
+
+------------------------------------------------------------
+FEATURES
+------------------------------------------------------------
+- Multiplayer support – Join with friends as long as you’re connected to the same server.
+- Client vs. Server separation – Demonstrates the fundamentals of Node.js networking.
+- Combat system – Engage in battles with skeleton mobs.
+- Game physics – Smooth movement, gravity, and collisions coded from scratch.
+- Mini story-driven adventure – A short but engaging pirate-themed quest.
+
+------------------------------------------------------------
+GETTING STARTED
+------------------------------------------------------------
+1. Clone or download this project to your machine.
+2. Open a terminal in the project folder.
+3. Start the Node.js server by running:
+
+   node server.js
+
+4. Open the client (for example, index.html) in your browser to begin playing.
+5. Share your server address with friends on the same network so they can join too.
+
+------------------------------------------------------------
+NOTE
+------------------------------------------------------------
+This project is not finished yet — it’s still in development. Expect bugs, rough edges, and plenty of skeleton bones. But I hope you enjoy what’s here so far!
+
+------------------------------------------------------------
+FUTURE PLANS
+------------------------------------------------------------
+- Expand story content and lore.
+- Add new combat moves and abilities.
+- Improve NPC behaviors and skeleton AI.
+- Refine multiplayer synchronization for smoother gameplay.
+
+------------------------------------------------------------
+LICENSE
+------------------------------------------------------------
+This project is open for learning and fun — feel free to fork, tinker, and expand!
+"""
