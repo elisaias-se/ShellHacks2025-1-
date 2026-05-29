@@ -4,13 +4,6 @@ Pirate’s Revenge
 A Node.js multiplayer pirate game prototype designed to demonstrate client vs. server architecture, multiplayer networking, and a combat system with physics — all built without the use of a traditional game engine.
 
 ------------------------------------------------------------
-STORY
-------------------------------------------------------------
-Long ago, the notorious pirate Captain Scurvy ruled the seas with a chest full of treasure. But his riches were stolen by vicious, bone-rattling skeleton mobs that now haunt the land.
-
-It’s up to you (and your fellow players) to fight through the skeleton hordes, retrieve Captain Scurvy’s treasure, and restore his honor. Will you claim victory, or will the skeletons claim your bones?
-
-------------------------------------------------------------
 FEATURES
 ------------------------------------------------------------
 - Multiplayer support – Join with friends as long as you’re connected to the same server.
@@ -34,7 +27,8 @@ GETTING STARTED
 ------------------------------------------------------------
 NOTE
 ------------------------------------------------------------
-This project is not finished yet — it’s still in development. Expect bugs, rough edges, and plenty of skeleton bones. But I hope you enjoy what’s here so far!
+This project is not finished yet - I will not be contuning the project either. This project was intended for a submission for SHELLHACKS 2025 which has now passed.
+Feel free to contribute! Below would be some suggestions that that you can maybe help with! Expect bugs, rough edges, and plenty of skeleton bones. But I hope you enjoy what’s here so far!
 
 ------------------------------------------------------------
 FUTURE PLANS
@@ -43,9 +37,3 @@ FUTURE PLANS
 - Add new combat moves and abilities.
 - Improve NPC behaviors and skeleton AI.
 - Refine multiplayer synchronization for smoother gameplay.
-
-------------------------------------------------------------
-LICENSE
-------------------------------------------------------------
-This project is open for learning and fun — feel free to fork, tinker, and expand!
-"""
